@@ -26,5 +26,5 @@ Pour ajouter un produit : copiez l'image dans `site/images/` puis ajoutez une li
 python build_site.py
 python -m http.server 8000 --directory site     # puis http://localhost:8000
 ```
-Python 3.8+ suffit (aucune dépendance). Les polices viennent de Google Fonts (internet requis).
+
 
