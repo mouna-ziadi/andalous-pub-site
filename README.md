@@ -1,6 +1,6 @@
-# Andalous Pub | Site vitrine bilingue (AR / FR)
+# Andalous Pub | Site vitrine bilingue
 
-Site web **statique** et **responsive** pour un atelier de calligraphie 
+Site web pour un atelier de calligraphie 
 Généré avec **Python**.
 
 ## Structure
